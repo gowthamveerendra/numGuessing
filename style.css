@@ -1,0 +1,33 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.container {
+  background-color: goldenrod;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.child1 {
+  padding: 20px;
+  background-color: black;
+  width: 400px;
+  height: 300px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 150%;
+}
+.child1 h1 {
+  color: aliceblue;
+}
+.child1 input {
+  font-size: 120%;
+}
+.child1 button {
+  font-size: 100%;
+}
